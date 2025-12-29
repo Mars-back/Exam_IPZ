@@ -1,0 +1,4 @@
+interface WeatherService
+{
+    String getWeatherData();
+}
